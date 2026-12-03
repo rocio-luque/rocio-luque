@@ -67,6 +67,37 @@
 
 <table role="presentation" width="100%" border="1" frame="box">
 <tr><td>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/bar-projects-dark.svg"><img src="assets/ui/bar-projects.svg" alt="" width="1600"></picture>
+
+<h2>Lo que voy construyendo</h2>
+
+<p>Un espacio para poner en práctica lo que aprendo y dar forma a nuevas ideas.</p>
+
+<table role="presentation" width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/ui/project-placeholder.svg" alt="" width="400">
+      <h3>Proyecto por añadir</h3>
+      <p>Un espacio reservado para un futuro proyecto.</p>
+      <p><img src="https://img.shields.io/badge/Tecnolog%C3%ADas-965D70?style=flat-square" alt="Tecnologías pendientes" height="23"> <img src="https://img.shields.io/badge/Estado-75617D?style=flat-square" alt="Estado pendiente" height="23"></p>
+      <p><sub>Código · Demo (pendientes)</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/ui/project-placeholder.svg" alt="" width="400">
+      <h3>Proyecto por añadir</h3>
+      <p>Un espacio reservado para un futuro proyecto.</p>
+      <p><img src="https://img.shields.io/badge/Tecnolog%C3%ADas-965D70?style=flat-square" alt="Tecnologías pendientes" height="23"> <img src="https://img.shields.io/badge/Estado-75617D?style=flat-square" alt="Estado pendiente" height="23"></p>
+      <p><sub>Código · Demo (pendientes)</sub></p>
+    </td>
+  </tr>
+</table>
+</td></tr>
+</table>
+
+<img src="assets/separador.svg" alt="" width="100%">
+
+<table role="presentation" width="100%" border="1" frame="box">
+<tr><td>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/bar-learning-dark.svg"><img src="assets/ui/bar-learning.svg" alt="" width="1600"></picture>
 
 <h2>Siempre aprendiendo</h2>
