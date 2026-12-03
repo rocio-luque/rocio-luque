@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="title desc">
+  <title id="title">Rocío Luque · Desarrolladora Web Junior</title>
+  <desc id="desc">Espacio de trabajo retro con una ventana, una cuadrícula y un ordenador ilustrado. UX/UI, accesibilidad y buenas prácticas.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 H 0 V 32" fill="none" stroke="#75617D" stroke-width="1" opacity=".55"/></pattern>
+  </defs>
+  <rect width="1600" height="500" fill="#28242C"/>
+  <rect x="41" y="39" width="1524" height="432" fill="#C77C96"/>
+  <rect x="29" y="27" width="1524" height="432" fill="#28242C" stroke="#FBF0E9" stroke-width="4"/>
+  <path d="M31 94H1551" stroke="#FBF0E9" stroke-width="4"/>
+  <rect x="31" y="29" width="1520" height="64" fill="#573B47"/>
+  <text x="61" y="70" fill="#FBF0E9" font-family="monospace" font-size="25" font-weight="bold">rocio-luque.exe</text>
+  <g fill="none" stroke="#FBF0E9" stroke-width="3"><rect x="1406" y="47" width="27" height="27"/><path d="M1412 66h15"/><rect x="1449" y="47" width="27" height="27"/><path d="M1455 53h15v15h-15z"/><rect x="1492" y="47" width="27" height="27"/><path d="m1499 54 13 13m0-13-13 13"/></g>
+  <path d="M31 96H1551V457H31z" fill="url(#grid)"/>
+  <text x="96" y="156" fill="#D8BACD" font-family="monospace" font-size="19" font-weight="bold" letter-spacing="3">HOLA, MUNDO <tspan fill="#E9BCC5">_</tspan></text>
+  <text x="94" y="234" fill="#FBF0E9" font-family="Arial, sans-serif" font-size="72" font-weight="700">Rocío Luque</text>
+  <text x="98" y="282" fill="#E9D9D8" font-family="Arial, sans-serif" font-size="30">Desarrolladora Web Junior</text>
+  <g font-family="monospace" font-size="18" font-weight="bold"><rect x="98" y="326" width="100" height="37" fill="#D8BACD"/><text x="114" y="351" fill="#28242C">UX/UI</text><rect x="207" y="326" width="181" height="37" fill="#C77C96"/><text x="221" y="351" fill="#28242C">Accesibilidad</text><rect x="397" y="326" width="195" height="37" fill="#FBF0E9"/><text x="411" y="351" fill="#28242C">Buenas prácticas</text></g>
+  <text x="99" y="414" fill="#D8BACD" font-family="monospace" font-size="17">&lt; diseño + código /&gt;</text>
+  <g transform="translate(1004 132)"><rect x="12" y="12" width="395" height="265" fill="#E9BCC5"/><rect width="395" height="265" fill="#28242C" stroke="#FBF0E9" stroke-width="4"/><rect x="2" y="2" width="391" height="39" fill="#573B47"/><path d="M0 41h395" stroke="#FBF0E9" stroke-width="4"/><text x="17" y="27" fill="#FBF0E9" font-family="monospace" font-size="16" font-weight="bold">workspace / 01</text><path d="M358 13l14 14m0-14-14 14" stroke="#FBF0E9" stroke-width="3"/>
+    <rect x="110" y="70" width="175" height="126" rx="8" fill="#D8BACD" stroke="#FBF0E9" stroke-width="4"/><rect x="125" y="84" width="145" height="91" fill="#28242C" stroke="#FBF0E9" stroke-width="3"/><path d="M146 109h49m-49 14h80m-80 14h60" stroke="#E9BCC5" stroke-width="5"/><path d="m224 111 10 10-10 10m-13-20-10 10 10 10" fill="none" stroke="#D8BACD" stroke-width="4"/><path d="M184 196v18h-24v9h76v-9h-24v-18" fill="#573B47" stroke="#FBF0E9" stroke-width="4"/><path d="M67 83h8v8h8v8h-8v8h-8v-8h-8v-8h8zM321 164h7v7h7v7h-7v7h-7v-7h-7v-7h7z" fill="#E9BCC5"/>
+  </g>
+</svg>
