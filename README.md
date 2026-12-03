@@ -76,16 +76,16 @@
 <table role="presentation" width="100%">
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/ui/project-placeholder.svg" alt="" width="400">
+      <img src="assets/ui/project-placeholder.svg" alt="" width="180">
       <h3>Proyecto por añadir</h3>
-      <p>Un espacio reservado para un futuro proyecto.</p>
+      <p>Próximamente.</p>
       <p><img src="https://img.shields.io/badge/Tecnolog%C3%ADas-965D70?style=flat-square" alt="Tecnologías pendientes" height="23"> <img src="https://img.shields.io/badge/Estado-75617D?style=flat-square" alt="Estado pendiente" height="23"></p>
       <p><sub>Código · Demo (pendientes)</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/ui/project-placeholder.svg" alt="" width="400">
+      <img src="assets/ui/project-placeholder.svg" alt="" width="180">
       <h3>Proyecto por añadir</h3>
-      <p>Un espacio reservado para un futuro proyecto.</p>
+      <p>Próximamente.</p>
       <p><img src="https://img.shields.io/badge/Tecnolog%C3%ADas-965D70?style=flat-square" alt="Tecnologías pendientes" height="23"> <img src="https://img.shields.io/badge/Estado-75617D?style=flat-square" alt="Estado pendiente" height="23"></p>
       <p><sub>Código · Demo (pendientes)</sub></p>
     </td>
