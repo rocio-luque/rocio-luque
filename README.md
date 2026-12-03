@@ -82,10 +82,11 @@
 <p>Un espacio para poner en práctica lo que aprendo, experimentar con nuevas ideas y dar forma a proyectos que combinan desarrollo y creatividad.</p>
 
 <img src="assets/ui/project-placeholder.svg" alt="" width="180">
-<h3>Plataforma educativa de marca blanca</h3>
+<h3>OpenClassy — plataforma educativa de marca blanca</h3>
 <p><strong>En planificación.</strong> Proyecto personal orientado al desarrollo de una plataforma educativa instalable y personalizable para academias de inglés, con web pública, aula virtual, evaluación de nivel asistida por inteligencia artificial y calculador de presupuestos formativos.</p>
 <p>Está pensada para alumnado de todas las edades y modalidades presenciales, online e híbridas. Su distribución como código abierto es una intención; la licencia aún está por decidir.</p>
 <p><sub>Áreas previstas: desarrollo full stack · UX/UI · accesibilidad · EdTech · inteligencia artificial · código abierto</sub></p>
+<p><a href="https://github.com/rocio-luque/OpenClassy">Ver repositorio de OpenClassy</a></p>
 </td></tr>
 </table>
 
